@@ -1,1 +1,25 @@
 @import "tailwindcss";
+@plugin "daisyui" {
+  themes: cuisine --default;
+}
+
+[data-theme="cuisine"] {
+  color-scheme: light;
+
+  --color-primary:          oklch(64.8% 0.158 52);
+  --color-primary-content:  oklch(100%  0     0);
+  --color-secondary:        oklch(57.5% 0.136 52);
+  --color-secondary-content:oklch(100%  0     0);
+  --color-accent:           oklch(76.4% 0.172 72);
+  --color-accent-content:   oklch(15%   0     0);
+  --color-neutral:          oklch(21.8% 0.007 35);
+  --color-neutral-content:  oklch(100%  0     0);
+  --color-base-100:         oklch(99%   0.009 87);
+  --color-base-200:         oklch(94%   0.033 72);
+  --color-base-300:         oklch(87.6% 0.053 67);
+  --color-base-content:     oklch(14.7% 0.007 35);
+  --color-info:             oklch(64.2% 0.187 232);
+  --color-success:          oklch(70.3% 0.187 148);
+  --color-warning:          oklch(76.4% 0.172 72);
+  --color-error:            oklch(63.7% 0.219 27);
+}
